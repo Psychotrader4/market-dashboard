@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-01T06:56:12+01:00",
-  "built_at_label": "01.12.2026 06:56 CET",
+  "built_at": "2026-12-01T08:10:42+01:00",
+  "built_at_label": "01.12.2026 08:10 CET",
   "groups": {
     "Indices": [
       {
@@ -118,11 +118,11 @@
       {
         "ticker": "^VIX",
         "daily": -7.77,
-        "intra": null,
+        "intra": -5.59,
         "5d": -17.51,
         "20d": 3.83,
-        "atr_pct": 30.3,
-        "dist_sma50_atr": 0.4,
+        "atr_pct": 23.4,
+        "dist_sma50_atr": 0.52,
         "rs": null,
         "rs_chart": null,
         "long": [],
@@ -152,7 +152,7 @@
         1.1
       ],
       "intra": [
-        -5.44,
+        -5.59,
         0.52
       ],
       "5d": [
