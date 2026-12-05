@@ -1,31 +1,31 @@
 {
-  "built_at": "2026-12-05T03:19:58+01:00",
-  "built_at_label": "05.12.2026 03:19 CET",
+  "built_at": "2026-12-05T03:50:33+01:00",
+  "built_at_label": "05.12.2026 03:50 CET",
   "groups": {
     "Indices": [
       {
         "ticker": "ACWI",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
-        "rs": 95.0,
+        "daily": -1.28,
+        "intra": -0.7,
+        "5d": 0.53,
+        "20d": -0.69,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -1.66,
+        "rs": 100.0,
         "rs_chart": "data/charts/ACWI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SPY",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
-        "rs": 80.0,
+        "daily": -1.5,
+        "intra": -0.82,
+        "5d": -0.03,
+        "20d": -0.67,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -1.89,
+        "rs": 57.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
@@ -35,30 +35,30 @@
           "SPXS",
           "SH"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "RSP",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
+        "daily": -0.07,
+        "intra": -0.48,
+        "5d": 0.64,
+        "20d": 1.34,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 1.38,
         "rs": 100.0,
         "rs_chart": "data/charts/RSP.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "QQQ",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
+        "daily": -2.64,
+        "intra": -0.96,
+        "5d": 0.53,
+        "20d": 1.14,
+        "atr_pct": 2.9,
+        "dist_sma50_atr": -2.2,
         "rs": 0.0,
         "rs_chart": "data/charts/QQQ.png",
         "long": [
@@ -67,45 +67,45 @@
         "short": [
           "SQQQ"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "QQQE",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
+        "daily": -1.57,
+        "intra": -0.84,
+        "5d": 0.98,
+        "20d": 1.87,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -1.28,
         "rs": 60.0,
         "rs_chart": "data/charts/QQQE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IAU",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
-        "rs": 70.0,
+        "daily": 1.21,
+        "intra": 1.91,
+        "5d": 3.78,
+        "20d": -7.62,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -2.08,
+        "rs": 95.0,
         "rs_chart": "data/charts/IAU.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SLV",
-        "daily": NaN,
-        "intra": null,
-        "5d": NaN,
-        "20d": NaN,
-        "atr_pct": NaN,
-        "dist_sma50_atr": NaN,
-        "rs": 65.0,
+        "daily": 0.46,
+        "intra": 2.2,
+        "5d": 5.89,
+        "20d": -11.1,
+        "atr_pct": 4.1,
+        "dist_sma50_atr": -2.97,
+        "rs": 85.0,
         "rs_chart": "data/charts/SLV.png",
         "long": [
           "AGQ"
@@ -113,7 +113,7 @@
         "short": [
           "ZSL"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "^VIX",
@@ -148,20 +148,20 @@
   "column_ranges": {
     "Indices": {
       "daily": [
-        NaN,
-        NaN
+        -2.64,
+        17.39
       ],
       "intra": [
-        0.84,
+        -0.96,
         10.26
       ],
       "5d": [
-        NaN,
-        NaN
+        -8.99,
+        5.89
       ],
       "20d": [
-        NaN,
-        NaN
+        -24.85,
+        1.87
       ]
     }
   }
