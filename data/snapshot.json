@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-29T22:52:34+01:00",
-  "built_at_label": "29.12.2026 22:52 CET",
+  "built_at": "2026-12-29T23:19:43+01:00",
+  "built_at_label": "29.12.2026 23:19 CET",
   "groups": {
     "Indices": [
       {
         "ticker": "ACWI",
         "daily": -0.25,
-        "intra": -0.28,
+        "intra": -0.31,
         "5d": 0.51,
         "20d": 0.25,
         "atr_pct": 1.4,
