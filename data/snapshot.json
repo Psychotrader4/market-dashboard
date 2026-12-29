@@ -1,17 +1,17 @@
 {
-  "built_at": "2026-12-26T02:00:54+01:00",
-  "built_at_label": "26.12.2026 02:00 CET",
+  "built_at": "2026-12-29T01:15:03+01:00",
+  "built_at_label": "29.12.2026 01:15 CET",
   "groups": {
     "Indices": [
       {
         "ticker": "ACWI",
-        "daily": 0.79,
-        "intra": 0.43,
-        "5d": 2.99,
-        "20d": 3.37,
+        "daily": -0.44,
+        "intra": 0.24,
+        "5d": 1.52,
+        "20d": 1.15,
         "atr_pct": 1.5,
-        "dist_sma50_atr": 0.07,
-        "rs": 100.0,
+        "dist_sma50_atr": -0.17,
+        "rs": 85.0,
         "rs_chart": "data/charts/ACWI.png",
         "long": [],
         "short": [],
@@ -19,12 +19,12 @@
       },
       {
         "ticker": "SPY",
-        "daily": 0.79,
-        "intra": 0.49,
-        "5d": 3.27,
-        "20d": 3.62,
-        "atr_pct": 1.6,
-        "dist_sma50_atr": 0.32,
+        "daily": -0.22,
+        "intra": 0.28,
+        "5d": 1.54,
+        "20d": 1.74,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": 0.24,
         "rs": 20.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
@@ -39,13 +39,13 @@
       },
       {
         "ticker": "RSP",
-        "daily": 0.83,
-        "intra": 0.59,
-        "5d": 2.87,
-        "20d": 1.36,
-        "atr_pct": 1.3,
-        "dist_sma50_atr": 0.75,
-        "rs": 15.0,
+        "daily": -0.06,
+        "intra": 0.17,
+        "5d": 1.63,
+        "20d": 0.07,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": 0.72,
+        "rs": 0.0,
         "rs_chart": "data/charts/RSP.png",
         "long": [],
         "short": [],
@@ -53,12 +53,12 @@
       },
       {
         "ticker": "QQQ",
-        "daily": 0.53,
-        "intra": 0.26,
-        "5d": 2.19,
-        "20d": 7.59,
+        "daily": -0.32,
+        "intra": 0.39,
+        "5d": 0.29,
+        "20d": 4.43,
         "atr_pct": 2.3,
-        "dist_sma50_atr": 0.58,
+        "dist_sma50_atr": 0.52,
         "rs": 100.0,
         "rs_chart": "data/charts/QQQ.png",
         "long": [
@@ -71,13 +71,13 @@
       },
       {
         "ticker": "QQQE",
-        "daily": 0.57,
-        "intra": 0.18,
-        "5d": 1.52,
-        "20d": 5.49,
-        "atr_pct": 1.9,
-        "dist_sma50_atr": 0.69,
-        "rs": 95.0,
+        "daily": -0.2,
+        "intra": 0.52,
+        "5d": -0.18,
+        "20d": 2.79,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": 0.64,
+        "rs": 75.0,
         "rs_chart": "data/charts/QQQE.png",
         "long": [],
         "short": [],
@@ -85,13 +85,13 @@
       },
       {
         "ticker": "IAU",
-        "daily": 0.34,
-        "intra": -0.18,
-        "5d": -2.01,
-        "20d": 1.5,
+        "daily": -1.01,
+        "intra": 0.01,
+        "5d": -1.49,
+        "20d": -1.55,
         "atr_pct": 1.9,
-        "dist_sma50_atr": -2.83,
-        "rs": 30.0,
+        "dist_sma50_atr": -3.22,
+        "rs": 25.0,
         "rs_chart": "data/charts/IAU.png",
         "long": [],
         "short": [],
@@ -99,13 +99,13 @@
       },
       {
         "ticker": "SLV",
-        "daily": 1.16,
-        "intra": 0.08,
-        "5d": -2.52,
-        "20d": 3.23,
+        "daily": -1.51,
+        "intra": -0.08,
+        "5d": -2.05,
+        "20d": -4.26,
         "atr_pct": 3.7,
-        "dist_sma50_atr": -3.05,
-        "rs": 60.0,
+        "dist_sma50_atr": -3.31,
+        "rs": 50.0,
         "rs_chart": "data/charts/SLV.png",
         "long": [
           "AGQ"
@@ -117,12 +117,12 @@
       },
       {
         "ticker": "^VIX",
-        "daily": -5.48,
-        "intra": -5.48,
-        "5d": -27.28,
-        "20d": -44.7,
-        "atr_pct": 22.8,
-        "dist_sma50_atr": -1.34,
+        "daily": 4.12,
+        "intra": -9.98,
+        "5d": -11.27,
+        "20d": -35.2,
+        "atr_pct": 21.5,
+        "dist_sma50_atr": -1.28,
         "rs": null,
         "rs_chart": null,
         "long": [],
@@ -131,12 +131,12 @@
       },
       {
         "ticker": "^VVIX",
-        "daily": -2.96,
-        "intra": -0.26,
-        "5d": -14.92,
-        "20d": -31.43,
+        "daily": -0.64,
+        "intra": -9.39,
+        "5d": -10.24,
+        "20d": -27.1,
         "atr_pct": 12.3,
-        "dist_sma50_atr": -1.9,
+        "dist_sma50_atr": -1.93,
         "rs": null,
         "rs_chart": null,
         "long": [],
@@ -148,20 +148,20 @@
   "column_ranges": {
     "Indices": {
       "daily": [
-        -5.48,
-        1.16
+        -1.51,
+        4.12
       ],
       "intra": [
-        -5.48,
-        0.59
+        -9.98,
+        0.52
       ],
       "5d": [
-        -27.28,
-        3.27
+        -11.27,
+        1.63
       ],
       "20d": [
-        -44.7,
-        7.59
+        -35.2,
+        4.43
       ]
     }
   }
