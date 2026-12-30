@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-30T22:30:23+01:00",
-  "built_at_label": "30.12.2026 22:30 CET",
+  "built_at": "2026-12-30T23:20:25+01:00",
+  "built_at_label": "30.12.2026 23:20 CET",
   "groups": {
     "Indices": [
       {
         "ticker": "ACWI",
         "daily": -0.68,
-        "intra": -0.67,
+        "intra": -0.74,
         "5d": 0.21,
         "20d": -1.32,
         "atr_pct": 1.4,
@@ -25,7 +25,7 @@
         "20d": -0.96,
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.46,
-        "rs": 72.0,
+        "rs": 88.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
