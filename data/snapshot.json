@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-30T23:20:25+01:00",
-  "built_at_label": "30.12.2026 23:20 CET",
+  "built_at": "2026-12-31T01:56:11+01:00",
+  "built_at_label": "31.12.2026 01:56 CET",
   "groups": {
     "Indices": [
       {
@@ -25,7 +25,7 @@
         "20d": -0.96,
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.46,
-        "rs": 88.0,
+        "rs": 72.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
