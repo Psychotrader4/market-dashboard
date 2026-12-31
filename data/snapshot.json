@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-31T22:27:38+01:00",
-  "built_at_label": "31.12.2026 22:27 CET",
+  "built_at": "2026-12-31T23:04:20+01:00",
+  "built_at_label": "31.12.2026 23:04 CET",
   "groups": {
     "Indices": [
       {
@@ -11,7 +11,7 @@
         "20d": -2.2,
         "atr_pct": 1.4,
         "dist_sma50_atr": -1.18,
-        "rs": 85.0,
+        "rs": 80.0,
         "rs_chart": "data/charts/ACWI.png",
         "long": [],
         "short": [],
@@ -20,12 +20,12 @@
       {
         "ticker": "SPY",
         "daily": -0.85,
-        "intra": -0.68,
-        "5d": -1.51,
-        "20d": -1.78,
+        "intra": -0.67,
+        "5d": -1.5,
+        "20d": -1.77,
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.95,
-        "rs": 2.0,
+        "rs": 65.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
@@ -77,7 +77,7 @@
         "20d": -1.38,
         "atr_pct": 1.8,
         "dist_sma50_atr": -0.48,
-        "rs": 95.0,
+        "rs": 90.0,
         "rs_chart": "data/charts/QQQE.png",
         "long": [],
         "short": [],
@@ -117,12 +117,12 @@
       },
       {
         "ticker": "^VIX",
-        "daily": 4.82,
-        "intra": 0.06,
-        "5d": 12.44,
-        "20d": -4.08,
-        "atr_pct": 17.2,
-        "dist_sma50_atr": -0.99,
+        "daily": 5.17,
+        "intra": 0.4,
+        "5d": 12.82,
+        "20d": -3.75,
+        "atr_pct": 17.1,
+        "dist_sma50_atr": -0.97,
         "rs": null,
         "rs_chart": null,
         "long": [],
@@ -131,12 +131,12 @@
       },
       {
         "ticker": "^VVIX",
-        "daily": 3.49,
-        "intra": -0.08,
-        "5d": 8.12,
-        "20d": 1.38,
+        "daily": 3.53,
+        "intra": -0.03,
+        "5d": 8.17,
+        "20d": 1.43,
         "atr_pct": 10.2,
-        "dist_sma50_atr": -1.32,
+        "dist_sma50_atr": -1.31,
         "rs": null,
         "rs_chart": null,
         "long": [],
@@ -149,19 +149,19 @@
     "Indices": {
       "daily": [
         -1.06,
-        4.82
+        5.17
       ],
       "intra": [
         -1.83,
-        0.06
+        0.4
       ],
       "5d": [
         -2.18,
-        12.44
+        12.82
       ],
       "20d": [
         -5.52,
-        1.38
+        1.43
       ]
     }
   }
