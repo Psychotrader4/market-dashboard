@@ -1,6 +1,6 @@
 {
-  "built_at": "2027-01-01T02:16:37+01:00",
-  "built_at_label": "01.01.2027 02:16 CET",
+  "built_at": "2027-01-01T02:50:59+01:00",
+  "built_at_label": "01.01.2027 02:50 CET",
   "groups": {
     "Indices": [
       {
@@ -25,7 +25,7 @@
         "20d": NaN,
         "atr_pct": NaN,
         "dist_sma50_atr": NaN,
-        "rs": 0.0,
+        "rs": 80.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
